@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+     <!-- bootstrap cdn -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.2/sweetalert.min.js" integrity="sha512-AA1Bzp5Q0K1KanKKmvN/4d3IRKVlv9PYgwFPvm32nPO6QS8yH1HO7LbgB1pgiOxPtfeg5zEn2ba64MUcqJx6CA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+ <!-- font awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .main .box{
+                background-color: #ace7d5;
+                width: 50%;
+                box-shadow: 8px 8px 16px #becfce, 
+              -8px -8px 16px #ffffff;
+              padding: 20px 2px;
+        }
+         .main .box .screen{
+                background-color: #e2f6f3;
+                padding: 10px;
+                width: 90%;
+
+        }
+        .main .box .screen2{
+              box-shadow: none;
+              border-radius: 0px;
+                
+                
+
+        }
+          .main .box .keys{
+              width: 55%;
+   height: 50%;
+    display: flex;
+ flex-direction: row;
+ justify-content: center;
+ align-items: center;
+justify-content: space-evenly;
+        margin: 4px;
+        cursor: pointer;
+
+        }
+        @media (max-width:650px) {
+               .main .box{
+               width: 90%;
+               transition: all 0.3s ease-in-out;
+        }
+         .main .keys{
+               width: 90%;
+               transition: all 0.3s ease-in-out;
+        }
+        }
+    </style>
+</head>
+<body>
+<div class="main" style="display: flex;flex-direction: column;">
+
+
+    <div class="box container-lg " style=" border-radius:30px 30px 0 0 ;" >
+
+     <div class="screen">
+         <h2>Enter Your <br> Secure Pin</h2>
+         
+        <div class="pin-box">
+            <div class="boxes pin-boxes" ></div>
+            <div class="boxes pin-boxes"></div>
+            <div class="boxes pin-boxes"></div>
+            <div class="boxes pin-boxes"></div>
+        </div>
+  
+        </div>
+</div>    
+
+ <div class="box container-lg "style="background-color: #dbe9f0; box-shadow:none; border-radius:0 0 30px  30px ;">
+
+     <div class="screen scree2">
+        
+         
+        <div class="keys ">
+            <div class="boxes" onclick="pressKey('1')">1</div>
+            <div class="boxes" onclick="pressKey('2')">2</div>
+            <div class="boxes" onclick="pressKey('3')">3</div>
+        </div>
+           <div class="keys">
+            <div class="boxes"onclick="pressKey('4')">4</div>
+            <div class="boxes wrong" onclick="pressKey('5')">5</div>
+            <div class="boxes wrong" onclick="pressKey('6')">6</div>
+        </div>
+           <div class="keys">
+            <div class="boxes wrong " onclick="pressKey('7')">7</div>
+            <div class="boxes wrong" onclick="pressKey('8')">8</div>
+            <div class="boxes wrong" onclick="pressKey('9')">9</div>
+        </div>
+         <div class="keys">
+            <div class="boxes  wrong">-</div>
+            <div class="boxes wrong" onclick="pressKey('0')">0</div>
+            <div class="boxes wrong" onclick="resetPin()">c</div>
+        </div>
+  
+        </div>
+</div>    
+
+
+
+
+
+
+
+
+
+
+
+
+ <!-- bootstrap cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<!-- <i class="fa-solid fa-asterisk"></i> -->
+    <script src="index.js"></script>
+</body>
+</html>
