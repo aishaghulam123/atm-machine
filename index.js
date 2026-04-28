@@ -97,7 +97,7 @@ function startTransaction() {
 let amount = Number(document.getElementById("userAmount").value);
   let currentBalance = Number(sessionStorage.getItem("atm_balance")) || 5000;
 
-  if (amount <= 0) {
+  if (amount <= 0 || isNaN(amount)) {
     Swal.fire({
       icon: "error",
       title: "Oops...",
@@ -105,6 +105,7 @@ let amount = Number(document.getElementById("userAmount").value);
     });
     return;
   }
+
 
 ///////////// transfer
   if (service === "transfer") {
